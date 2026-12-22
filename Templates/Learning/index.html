@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML CSS JS Test</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .container {
+            max-width: 450px;
+            margin: auto;
+            padding: 30px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+        }
+
+        h1 {
+            color: #00e5ff;
+        }
+
+        button {
+            background: #00e5ff;
+            color: #111;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #00bcd4;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 20px;
+            color: #00ff99;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Welcome to My Website</h1>
+
+        <p>HTML, CSS and JavaScript Testing Page</p>
+
+        <input type="text" id="username" placeholder="Enter your name">
+
+        <br><br>
+
+        <button onclick="showMessage()">Click Me</button>
+
+        <h3 id="result">Waiting for action...</h3>
+    </div>
+
+    <script>
+        function showMessage() {
+            let name = document.getElementById("username").value;
+
+            if (name.trim() === "") {
+                document.getElementById("result").innerText =
+                    "Please enter your name!";
+            } else {
+                document.getElementById("result").innerText =
+                    "Hello, " + name + "! JavaScript is working!";
+            }
+        }
+    </script>
+
+</body>
+</html>
+```
